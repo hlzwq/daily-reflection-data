@@ -1509,6 +1509,38 @@ const reflections = [
     "reflectionSummary": "",
     "reflectionTags": [],
     "reflectionContent": ""
+  },
+  {
+    "date": "2026-12-20",
+    "type": "merged",
+    "title": "2026-12-20 每日反思（周日，复盘 12-20 周日）",
+    "summary": "title: \"2026-12-20 每日反思\" date: 2026-12-20 source: reflection",
+    "tags": [],
+    "content": "## 每日反思 · 2026-12-20 每日反思（周日，复盘 12-20 周日）\n\n---\ntitle: \"2026-12-20 每日反思\"\ndate: 2026-12-20\nsource: reflection\n---\n\n# 2026-12-20 每日反思（周日，复盘 12-20 周日）\n\n## 数据源交叉验证（5 项）\n\n| 数据源 | 结果 |\n|---|---|\n| memory/2026-12-20.md | 不存在 |\n| sessions_list（活跃 + 最近 48h/14d） | 0 个会话 |\n| git log（workspace 最近 48h） | 无提交，无未跟踪新改动 |\n| 飞书 message 历史 | 工具返回需要 messageId（当前 cron 会话无可用消息锚点），无法拉取历史；但 cron jobs-state 显示 12-20 当日除 07:05 反思 cron 外无任何触发记录 |\n| WebDAV -A Daily 最近 24h 新增 | 无（最新文件仍是 12-19 每日反思） |\n\n结论：**12-20 为真无事件日**，5 个数据源中 4 项直接确认为空、1 项（飞书历史）受限但旁证（cron 触发记录）支持无对话。未硬编薄弱点。\n\n## 事件记录：昨日反思 cron 首次硬失败\n\n- 12-20 07:05 的反思 cron 因 **API rate limit** 中断（jobs-state: lastErrorReason=rate_limit，consecutiveErrors=1），未产出 12-20-每日反思.md，WebDAV 上也无该文件\n- 这是反思系统运行以来首次因配额失败，属基础设施事件而非数据事件——不算\"漏反思\"，但暴露单点：**cron 依赖单一 API 通道，配额耗尽时整条链路静默中断**\n- 连续 8 天（12-12 ~ 12-19）均为无对话静默日，反思产出重复度高，API 消耗与信息产出比在恶化\n\n## 改进动作\n\n- 观察今天（12-21）cron 是否恢复正常（本次运行即为验证）；若 consecutiveErrors 继续增长，需在飞书主动告警花栖老师，而不是等她发现\n- 长期建议（不擅自执行）：无对话静默日的反思可考虑降频或合并为周报，降低无效 API 消耗——待花栖老师决定\n\n## 挂账对账（沿用）\n\n- PAT 401 待轮换（挂账约 3 个月）：小程序同步仍依赖定时任务兜底\n- RMIT 身份待问：无新对话，未触发\n\n## 推荐阅读\n\n按主题锚定《系统之美》。上次进度停在系统基模部分，建议今日读「系统的陷阱（Traps）」章节中「目标侵蚀（Drift to Low Performance）」一节——与反思 cron 连续静默日 + 配额失败后的降级模式直接相关：系统表现下滑时若只是按惯性继续跑而不修正标准，就会滑向低绩效均衡。\n",
+    "daily_content": "---\ntitle: \"2026-12-20 每日反思\"\ndate: 2026-12-20\nsource: reflection\n---\n\n# 2026-12-20 每日反思（周日，复盘 12-20 周日）\n\n## 数据源交叉验证（5 项）\n\n| 数据源 | 结果 |\n|---|---|\n| memory/2026-12-20.md | 不存在 |\n| sessions_list（活跃 + 最近 48h/14d） | 0 个会话 |\n| git log（workspace 最近 48h） | 无提交，无未跟踪新改动 |\n| 飞书 message 历史 | 工具返回需要 messageId（当前 cron 会话无可用消息锚点），无法拉取历史；但 cron jobs-state 显示 12-20 当日除 07:05 反思 cron 外无任何触发记录 |\n| WebDAV -A Daily 最近 24h 新增 | 无（最新文件仍是 12-19 每日反思） |\n\n结论：**12-20 为真无事件日**，5 个数据源中 4 项直接确认为空、1 项（飞书历史）受限但旁证（cron 触发记录）支持无对话。未硬编薄弱点。\n\n## 事件记录：昨日反思 cron 首次硬失败\n\n- 12-20 07:05 的反思 cron 因 **API rate limit** 中断（jobs-state: lastErrorReason=rate_limit，consecutiveErrors=1），未产出 12-20-每日反思.md，WebDAV 上也无该文件\n- 这是反思系统运行以来首次因配额失败，属基础设施事件而非数据事件——不算\"漏反思\"，但暴露单点：**cron 依赖单一 API 通道，配额耗尽时整条链路静默中断**\n- 连续 8 天（12-12 ~ 12-19）均为无对话静默日，反思产出重复度高，API 消耗与信息产出比在恶化\n\n## 改进动作\n\n- 观察今天（12-21）cron 是否恢复正常（本次运行即为验证）；若 consecutiveErrors 继续增长，需在飞书主动告警花栖老师，而不是等她发现\n- 长期建议（不擅自执行）：无对话静默日的反思可考虑降频或合并为周报，降低无效 API 消耗——待花栖老师决定\n\n## 挂账对账（沿用）\n\n- PAT 401 待轮换（挂账约 3 个月）：小程序同步仍依赖定时任务兜底\n- RMIT 身份待问：无新对话，未触发\n\n## 推荐阅读\n\n按主题锚定《系统之美》。上次进度停在系统基模部分，建议今日读「系统的陷阱（Traps）」章节中「目标侵蚀（Drift to Low Performance）」一节——与反思 cron 连续静默日 + 配额失败后的降级模式直接相关：系统表现下滑时若只是按惯性继续跑而不修正标准，就会滑向低绩效均衡。\n",
+    "filename": "2026-12-20-每日反思.md",
+    "has_reflection": false,
+    "reflection_title": "",
+    "reflection_summary": "",
+    "reflection_tags": [],
+    "reflection_content": "",
+    "docs": [
+      {
+        "id": "2026-12-20-daily_reflection-0",
+        "date": "2026-12-20",
+        "type": "daily_reflection",
+        "label": "每日反思",
+        "title": "2026-12-20 每日反思（周日，复盘 12-20 周日）",
+        "summary": "title: \"2026-12-20 每日反思\" date: 2026-12-20 source: reflection",
+        "tags": [],
+        "filename": "2026-12-20-每日反思.md",
+        "content": "---\ntitle: \"2026-12-20 每日反思\"\ndate: 2026-12-20\nsource: reflection\n---\n\n# 2026-12-20 每日反思（周日，复盘 12-20 周日）\n\n## 数据源交叉验证（5 项）\n\n| 数据源 | 结果 |\n|---|---|\n| memory/2026-12-20.md | 不存在 |\n| sessions_list（活跃 + 最近 48h/14d） | 0 个会话 |\n| git log（workspace 最近 48h） | 无提交，无未跟踪新改动 |\n| 飞书 message 历史 | 工具返回需要 messageId（当前 cron 会话无可用消息锚点），无法拉取历史；但 cron jobs-state 显示 12-20 当日除 07:05 反思 cron 外无任何触发记录 |\n| WebDAV -A Daily 最近 24h 新增 | 无（最新文件仍是 12-19 每日反思） |\n\n结论：**12-20 为真无事件日**，5 个数据源中 4 项直接确认为空、1 项（飞书历史）受限但旁证（cron 触发记录）支持无对话。未硬编薄弱点。\n\n## 事件记录：昨日反思 cron 首次硬失败\n\n- 12-20 07:05 的反思 cron 因 **API rate limit** 中断（jobs-state: lastErrorReason=rate_limit，consecutiveErrors=1），未产出 12-20-每日反思.md，WebDAV 上也无该文件\n- 这是反思系统运行以来首次因配额失败，属基础设施事件而非数据事件——不算\"漏反思\"，但暴露单点：**cron 依赖单一 API 通道，配额耗尽时整条链路静默中断**\n- 连续 8 天（12-12 ~ 12-19）均为无对话静默日，反思产出重复度高，API 消耗与信息产出比在恶化\n\n## 改进动作\n\n- 观察今天（12-21）cron 是否恢复正常（本次运行即为验证）；若 consecutiveErrors 继续增长，需在飞书主动告警花栖老师，而不是等她发现\n- 长期建议（不擅自执行）：无对话静默日的反思可考虑降频或合并为周报，降低无效 API 消耗——待花栖老师决定\n\n## 挂账对账（沿用）\n\n- PAT 401 待轮换（挂账约 3 个月）：小程序同步仍依赖定时任务兜底\n- RMIT 身份待问：无新对话，未触发\n\n## 推荐阅读\n\n按主题锚定《系统之美》。上次进度停在系统基模部分，建议今日读「系统的陷阱（Traps）」章节中「目标侵蚀（Drift to Low Performance）」一节——与反思 cron 连续静默日 + 配额失败后的降级模式直接相关：系统表现下滑时若只是按惯性继续跑而不修正标准，就会滑向低绩效均衡。\n"
+      }
+    ],
+    "hasReflection": false,
+    "reflectionSummary": "",
+    "reflectionTags": [],
+    "reflectionContent": ""
   }
 ];
 const dateMap = new Map();
