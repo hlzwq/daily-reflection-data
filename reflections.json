@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-28T17:42:15Z",
+  "updatedAt": "2026-12-29T01:16:07Z",
   "window": {
     "months": [
       "2026-11",
@@ -9,8 +9,8 @@
     "mode": "rolling",
     "size": 2
   },
-  "count": 49,
-  "docCount": 49,
+  "count": 50,
+  "docCount": 50,
   "days": [
     {
       "date": "2026-11-02",
@@ -801,6 +801,22 @@
           "tags": [],
           "filename": "2026-12-27-每日反思.md",
           "content": "# 每日反思 2026-12-27（周日）\n\n## 数据源交叉验证（5 源）\n\n1. `memory/2026-12-27.md` — 不存在\n2. `sessions_list`（最近 48h）— 0 个会话\n3. `git log`（48h）— 无新提交\n4. `memory/2026-12-27-reflection-uploaded.md` — 仅昨日反思元记录，无对话\n5. WebDAV `-A Daily` — 昨日已有反思文件，无其他新增\n\n**结论**：2026-12-27 为无对话日，无反思内容可写。连续多日无事件日，无薄弱点可提取——不为填空而编造。\n\n## 今日推荐阅读\n\n主题锚定 Donella Meadows《系统之美》。上一次阅读进度若无变化，建议继续推进下一章节（约 20 分钟）。\n\n## 挂账（未变化）\n\n- GitHub PAT 失效待花栖老师轮换（repository_dispatch 401，已多日）\n- RMIT 身份确认待问\n- 无事件日降噪提议已提 2 次未答复——本反思继续执行，不再重复提醒\n"
+        }
+      ],
+      "docCount": 1
+    },
+    {
+      "date": "2026-12-28",
+      "docs": [
+        {
+          "id": "2026-12-28-daily_reflection-0",
+          "type": "daily_reflection",
+          "label": "每日反思",
+          "title": "2026-12-28 每日反思（复盘 12-27 周日）",
+          "summary": "title: \"每日反思\" date: 2026-12-28 source: 每日反思",
+          "tags": [],
+          "filename": "2026-12-28-每日反思.md",
+          "content": "---\ntitle: \"每日反思\"\ndate: 2026-12-28\nsource: 每日反思\n---\n\n# 2026-12-28 每日反思（复盘 12-27 周日）\n\n## 数据源检查（5 项）\n\n1. memory/2026-12-27.md — 不存在\n2. sessions_list（活跃 + 最近 48h）— 空\n3. git log 最近 48h — 无提交\n4. WebDAV -A Daily/2026-12/ — 无 12-27 之后新增文件\n5. memory/2026-12-27-reflection-uploaded.md — 仅昨日 cron 自动记录，非对话\n\n## 结论\n\n连续第 6 天无对话日。无薄弱点可分析——不编造。\n\n## 推荐阅读\n\n《系统之美》主题锚定不变（每日 1-2 章）。今日无对话暴露新薄弱点，不偏离主题。\n\n## 挂账（不变）\n\n- GitHub PAT 待花栖老师轮换（repository_dispatch 401）\n- RMIT 身份待确认\n- 无事件日降噪提议已提 2 次未答复——不再重复提醒\n"
         }
       ],
       "docCount": 1
@@ -1948,6 +1964,29 @@
           "tags": [],
           "filename": "2026-12-27-每日反思.md",
           "content": "# 每日反思 2026-12-27（周日）\n\n## 数据源交叉验证（5 源）\n\n1. `memory/2026-12-27.md` — 不存在\n2. `sessions_list`（最近 48h）— 0 个会话\n3. `git log`（48h）— 无新提交\n4. `memory/2026-12-27-reflection-uploaded.md` — 仅昨日反思元记录，无对话\n5. WebDAV `-A Daily` — 昨日已有反思文件，无其他新增\n\n**结论**：2026-12-27 为无对话日，无反思内容可写。连续多日无事件日，无薄弱点可提取——不为填空而编造。\n\n## 今日推荐阅读\n\n主题锚定 Donella Meadows《系统之美》。上一次阅读进度若无变化，建议继续推进下一章节（约 20 分钟）。\n\n## 挂账（未变化）\n\n- GitHub PAT 失效待花栖老师轮换（repository_dispatch 401，已多日）\n- RMIT 身份确认待问\n- 无事件日降噪提议已提 2 次未答复——本反思继续执行，不再重复提醒\n"
+        }
+      ],
+      "docCount": 1
+    },
+    {
+      "date": "2026-12-28",
+      "summary": "title: \"每日反思\" date: 2026-12-28 source: 每日反思",
+      "tags": [],
+      "content": "---\ntitle: \"每日反思\"\ndate: 2026-12-28\nsource: 每日反思\n---\n\n# 2026-12-28 每日反思（复盘 12-27 周日）\n\n## 数据源检查（5 项）\n\n1. memory/2026-12-27.md — 不存在\n2. sessions_list（活跃 + 最近 48h）— 空\n3. git log 最近 48h — 无提交\n4. WebDAV -A Daily/2026-12/ — 无 12-27 之后新增文件\n5. memory/2026-12-27-reflection-uploaded.md — 仅昨日 cron 自动记录，非对话\n\n## 结论\n\n连续第 6 天无对话日。无薄弱点可分析——不编造。\n\n## 推荐阅读\n\n《系统之美》主题锚定不变（每日 1-2 章）。今日无对话暴露新薄弱点，不偏离主题。\n\n## 挂账（不变）\n\n- GitHub PAT 待花栖老师轮换（repository_dispatch 401）\n- RMIT 身份待确认\n- 无事件日降噪提议已提 2 次未答复——不再重复提醒\n",
+      "hasReflection": false,
+      "reflectionSummary": "",
+      "reflectionTags": [],
+      "reflectionContent": "",
+      "docs": [
+        {
+          "id": "2026-12-28-daily_reflection-0",
+          "type": "daily_reflection",
+          "label": "每日反思",
+          "title": "2026-12-28 每日反思（复盘 12-27 周日）",
+          "summary": "title: \"每日反思\" date: 2026-12-28 source: 每日反思",
+          "tags": [],
+          "filename": "2026-12-28-每日反思.md",
+          "content": "---\ntitle: \"每日反思\"\ndate: 2026-12-28\nsource: 每日反思\n---\n\n# 2026-12-28 每日反思（复盘 12-27 周日）\n\n## 数据源检查（5 项）\n\n1. memory/2026-12-27.md — 不存在\n2. sessions_list（活跃 + 最近 48h）— 空\n3. git log 最近 48h — 无提交\n4. WebDAV -A Daily/2026-12/ — 无 12-27 之后新增文件\n5. memory/2026-12-27-reflection-uploaded.md — 仅昨日 cron 自动记录，非对话\n\n## 结论\n\n连续第 6 天无对话日。无薄弱点可分析——不编造。\n\n## 推荐阅读\n\n《系统之美》主题锚定不变（每日 1-2 章）。今日无对话暴露新薄弱点，不偏离主题。\n\n## 挂账（不变）\n\n- GitHub PAT 待花栖老师轮换（repository_dispatch 401）\n- RMIT 身份待确认\n- 无事件日降噪提议已提 2 次未答复——不再重复提醒\n"
         }
       ],
       "docCount": 1
